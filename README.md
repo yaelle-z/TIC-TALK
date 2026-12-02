@@ -15,9 +15,6 @@ The notebooks and pythons files are organized by modality :
 ---
 
 ## 1. Image
-### `from_video_to_sampled_images.ipynb.ipynb`
-- **Input**: Raw video files (`.mp4`) from the corpus (not included)
-- **Output**: A series of images extracted at regular intervals (e.g., 1 frame/second)
 
 ### `yolov8_shot_classifier_training.ipynb`
 - **Input**: Annotated images labeled with shot types + annotation CSV (exported from Label Studio)
